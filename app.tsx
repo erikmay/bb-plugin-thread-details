@@ -58,6 +58,17 @@ function relativeTime(from: number, now: number): string {
   return `${Math.floor(days / 365)}y`;
 }
 
+/**
+ * When the thread last started, finished or failed. `updatedAt` also moves
+ * when the thread is opened, renamed, pinned or filed, so it would read "now"
+ * for any thread you just looked at. A legacy row without it reports 0.
+ */
+function lastActivityAt(thread: PluginSidebarThread): number {
+  return thread.experimental_statusChangedAt > 0
+    ? thread.experimental_statusChangedAt
+    : thread.updatedAt;
+}
+
 function environmentLabel(
   thread: PluginSidebarThread,
   providerNames: ReadonlyMap<string, string>,
@@ -106,6 +117,7 @@ function ThreadDetails({
   const environment = environmentLabel(thread, data.environmentProviderNames);
   const machine = thread.host?.name ?? null;
   const usesBranch = Boolean(thread.environment?.branchName);
+  const activityAt = lastActivityAt(thread);
   return (
     <span className="flex w-full min-w-0 items-center gap-2 text-[12px] leading-4 text-muted-foreground">
       {project === null ? null : (
@@ -134,9 +146,9 @@ function ThreadDetails({
       )}
       <span
         className="ml-auto shrink-0 tabular-nums"
-        title={`Last activity: ${new Date(thread.updatedAt).toLocaleString()}`}
+        title={`Last activity: ${new Date(activityAt).toLocaleString()}`}
       >
-        {relativeTime(thread.updatedAt, data.now)}
+        {relativeTime(activityAt, data.now)}
       </span>
     </span>
   );
