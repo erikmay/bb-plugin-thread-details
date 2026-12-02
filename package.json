@@ -1,6 +1,27 @@
 {
   "name": "bb-plugin-thread-details",
-  "version": "0.1.0",
+  "version": "0.2.0",
+  "description": "bb plugin: shows each thread's project, environment, machine and last run under its title in the sidebar",
+  "license": "MIT",
+  "author": "Erik May (https://github.com/erikmay)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erikmay/bb-plugin-thread-details.git"
+  },
+  "homepage": "https://github.com/erikmay/bb-plugin-thread-details#readme",
+  "bugs": {
+    "url": "https://github.com/erikmay/bb-plugin-thread-details/issues"
+  },
+  "keywords": [
+    "bb-plugin",
+    "bb",
+    "sidebar",
+    "thread-list",
+    "metadata",
+    "machines",
+    "environments",
+    "branches"
+  ],
   "type": "module",
   "engines": {
     "bb": ">=0.51",
@@ -8,13 +29,23 @@
   },
   "bb": {
     "name": "Thread Details",
-    "description": "Shows each thread's project, environment, machine, and last activity under its title in the thread list.",
+    "description": "See each thread's project, environment, machine and last run under its title in the sidebar, without opening it.",
     "branding": {
       "icon": "LayoutList"
     },
     "server": "./server.ts",
     "app": "./app.tsx",
     "skills": []
+  },
+  "bbMarketplace": {
+    "category": "thread-management",
+    "screenshots": [
+      "./screenshots/sidebar.png"
+    ]
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "bb plugin build"
   },
   "dependencies": {},
   "devDependencies": {
