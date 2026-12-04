@@ -1,25 +1,23 @@
 {
   "name": "bb-plugin-thread-details",
-  "version": "0.2.0",
-  "description": "bb plugin: shows each thread's project, environment, machine and last run under its title in the sidebar",
+  "version": "0.2.1",
+  "description": "bb plugin: see each thread's project, environment, machine and last run under its title in the sidebar.",
   "license": "MIT",
   "author": "Erik May (https://github.com/erikmay)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/erikmay/bb-plugin-thread-details.git"
   },
-  "homepage": "https://github.com/erikmay/bb-plugin-thread-details#readme",
+  "homepage": "https://github.com/erikmay/bb-plugin-thread-details",
   "bugs": {
     "url": "https://github.com/erikmay/bb-plugin-thread-details/issues"
   },
   "keywords": [
     "bb-plugin",
-    "bb",
     "sidebar",
     "thread-list",
     "metadata",
     "machines",
-    "environments",
     "branches"
   ],
   "type": "module",
