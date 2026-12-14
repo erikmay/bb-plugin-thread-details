@@ -22,7 +22,7 @@ last ran. You can tell threads apart and spot stale ones without opening them.
 
 ## Requirements
 
-- bb ≥ 0.51.
+- bb ≥ 0.52.
 - bb's built-in sidebar thread list, with row metadata turned on (see
   Install). A plugin that replaces the thread list only shows the line if it
   renders row metadata.

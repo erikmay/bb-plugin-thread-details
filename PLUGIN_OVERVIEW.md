@@ -23,6 +23,6 @@ badge.
 
 ## Requirements
 
-- bb 0.51 or later, using bb's built-in sidebar thread list.
+- bb 0.52 or later, using bb's built-in sidebar thread list.
 - Row metadata turned on: Threads actions → Organize → Rows → Metadata, or
   `bb thread-list prefs set showRowMetadata true`.
