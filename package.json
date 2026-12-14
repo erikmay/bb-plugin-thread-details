@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-thread-details",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "bb plugin: see each thread's project, environment, machine and last run under its title in the sidebar.",
   "license": "MIT",
   "author": "Erik May (https://github.com/erikmay)",
